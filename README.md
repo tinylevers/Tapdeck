@@ -425,6 +425,10 @@ virtual device driver comes from.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Kosuke Satake.
+Tapdeck is free software under the GNU General Public License, version 3 (GPL-3.0): Copyright (c) 2026 Kosuke Satake
+(see [LICENSE](LICENSE)).
+
+Tapdeck is the official name of this project and <https://github.com/kosuke-apps/Tapdeck> its official source; forks use
+another name.
 
 This app was built with the help of Claude (Anthropic) through Claude Code; design, review and testing are by Kosuke Satake. Anthropic does not endorse this app.

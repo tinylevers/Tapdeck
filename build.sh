@@ -45,6 +45,7 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 cp Resources/Tapdeck.icns "$APP/Contents/Resources/Tapdeck.icns"
+cp LICENSE THIRD_PARTY.md "$APP/Contents/Resources/"
 
 # The compiler also lists every string the code asks to have translated, one
 # .stringsdata file per source file. The check below compares that list with the
