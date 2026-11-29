@@ -158,7 +158,7 @@ sudo ./install-driver.sh     # once, installs the virtual device driver (asks fo
 ```
 
 From a release: download `Tapdeck-<version>.dmg` from the
-[Releases page](https://github.com/kosuke-apps/Tapdeck/releases), open it, and drag
+[Releases page](https://github.com/tinylevers/Tapdeck/releases), open it, and drag
 `Tapdeck.app` onto the Applications folder beside it. The app is signed but not
 notarized, so macOS blocks the first launch: open System Settings › Privacy & Security
 and click **Open Anyway** next to the message about Tapdeck.
@@ -428,7 +428,7 @@ virtual device driver comes from.
 Tapdeck is free software under the GNU General Public License, version 3 (GPL-3.0): Copyright (c) 2026 Kosuke Satake
 (see [LICENSE](LICENSE)).
 
-Tapdeck is the official name of this project and <https://github.com/kosuke-apps/Tapdeck> its official source; forks use
+Tapdeck is the official name of this project and <https://github.com/tinylevers/Tapdeck> its official source; forks use
 another name.
 
 This app was built with the help of Claude (Anthropic) through Claude Code; design, review and testing are by Kosuke Satake. Anthropic does not endorse this app.
