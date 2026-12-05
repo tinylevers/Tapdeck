@@ -4,6 +4,8 @@ Audio routing and recording for macOS — taking in the sound of individual apps
 inputs, mixing it, and sending it to several outputs, including virtual devices,
 built on Core Audio's modern APIs.
 
+Website: <https://tinylevers.pages.dev/tapdeck/>
+
 ## What it is for
 
 macOS gives every application one output and lets you pick one input. That is
